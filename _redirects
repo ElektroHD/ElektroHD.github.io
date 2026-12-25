@@ -1,0 +1,7 @@
+# Alte/überholte Lichtplanungs-URL auf die aktuelle Beleuchtungsseite konsolidieren
+/lichtplanung /beleuchtung.html 301
+/lichtplanung/ /beleuchtung.html 301
+/lichtplanung.html /beleuchtung.html 301
+
+# WICHTIG: Kein globales /* /index.html 200 mehr.
+# Nicht vorhandene URLs sollen als echte 404 enden und nicht als Soft-404 die Startseite ausliefern.
